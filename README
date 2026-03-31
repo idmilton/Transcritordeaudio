@@ -1,0 +1,16 @@
+
+TranscriberAudio - Transcrição de Áudio com Whisper
+===================================================
+
+Instalação:
+1. Execute o instalador TranscriberAudio_Setup.exe
+2. Siga as instruções do assistente
+3. O programa será instalado com todas as dependências
+
+Recursos:
+- Transcrição automática de áudio (.m4a, .mp3, .wav)
+- Múltiplos modelos de precisão
+- Interface amigável
+- Instala automática do FFmpeg
+
+Suporte: Para dúvidas, consulte a documentação.
